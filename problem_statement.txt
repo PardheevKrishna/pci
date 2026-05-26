@@ -1,0 +1,185 @@
+=============================================================================
+PCI HACKATHON PROBLEM STATEMENT & SPECIFICATION
+=============================================================================
+
+1. PROBLEM DESCRIPTION
+-----------------------------------------------------------------------------
+Enterprise systems exchange PCI (Payment Card Industry) data, often without 
+a clear business need. As new systems are integrated with legacy platforms, 
+PCI Cardholder data propagates across complex upstream and downstream paths, 
+making it difficult to identify the original source, understand dependencies, 
+or determine where tokenization or segmentation efforts should be applied.
+
+- A system could be passing PCI data to 10+ downstream systems, who are then 
+  passing to 10+ other, and so on, even passing PCI data back to systems 
+  that were earlier in the flow.
+- Systems span across all Technology groups, making it difficult to clearly 
+  determine impacts from upstream changes.
+- Lack of precise data mapping across all systems means systems can be in 
+  receipt of PCI data without realizing it, leading to security concerns.
+- While BAM is the system of record for application data, it does not capture 
+  component-level detail (e.g., whether PAN (Primary Account Number aka Debit 
+  and Credit card number) is present in specific integrations or whether 
+  there is a true business need). As a result, the available data may be 
+  incomplete or imprecise, reflecting the limitations of self-reported metadata.
+- Strategic efforts to convert system usage from PAN to CRN (Card Reference 
+  Number) are not able to reliably identify where the real work to tokenize is.
+  * Note: By using the CRN instead of PAN, systems are effectively taken out 
+    of scope of the 200+ PCI DSS requirements. This is because the CRN is 
+    non-transactable, meaning that if the CRN gets into the hands of bad 
+    actors, it cannot be used for any financial transactions.
+
+2. HACKATHON MISSION
+-----------------------------------------------------------------------------
+The goal of this hackathon is to improve enterprise understanding and decision-making 
+around PCI data exposure by creating a clear, explainable view of how PCI data flows 
+across systems. Specifically, teams will focus on the following goals, in order:
+
+- Establish current-state visibility by building a Directed Acyclic Graph (DAG) 
+  of system interdependencies that shows how PCI data originates, moves, and 
+  is exchanged across applications throughout the enterprise.
+- Make PCI scope understandable to multiple audiences by using visualizations 
+  that clearly illustrate which systems fall within PCI scope and how those 
+  systems are connected within the broader Cardholder Data Environment (CDE).
+- Identify and analyze influential systems in PCI data flows, such as systems 
+  that act as primary distributors of PCI data to many downstream consumers, 
+  using explainable techniques (e.g., centrality-based or graph-based approaches).
+- Enable prioritization of risk-reduction strategies by highlighting systems where 
+  intervention provides the greatest impact, including opportunities to reduce 
+  CDE segment scope or introduce tokenization to lower overall PCI exposure.
+- Demonstrate the "clean stream" effect by showing how tokenizing PCI at true 
+  source systems can de-scope or simplify PCI requirements for multiple downstream 
+  systems through a single, targeted intervention.
+- Support safe decision-making and experimentation, allowing teams to evaluate 
+  tokenization or other PCI data removal approaches without introducing risk to 
+  business operations or remediating PCI controls directly.
+
+Solutions should emphasize current-state lineage, transparency, and decision support, 
+rather than direct remediation of PCI compliance controls.
+
+3. INPUTS
+-----------------------------------------------------------------------------
+Participants will be provided with BAM extracts for known PCI systems along with 
+their upstream and downstream system connections. The provided datasets are the 
+authoritative starting point. Teams may identify gaps or inconsistencies but should 
+not assume the existence of undocumented systems or relationships beyond what can 
+be inferred from the data.
+
+1. BAM Extract – PCI = Y and upstream/downstream relationships
+2. BAM Extract – PCI = All Systems (regardless of PCI status) and upstream relationships are PCI = Y
+3. BAM Extract – PCI = All Systems (regardless of PCI status) downstream relationships are PCI = Y
+4. BAM Extract – All systems flagged with any type of PCI data
+
+Additional data sets available for teams to review if useful:
+1. CDE End State Survey – Up and downstream dependencies from survey respondents
+2. List of non-PCI systems found to be writing PAN in clear text to Splunk along with their stated source of PAN
+
+These supplemental datasets may highlight discrepancies within BAM and should be 
+treated as signals for analysis rather than authoritative replacements.
+
+The provided data sets represent the baseline inputs available to all teams. Participants 
+are encouraged to leverage these datasets as a starting point and may incorporate 
+additional data sources if they enhance the proposed solution, provided those sources 
+are clearly identified and their reliability and assumptions are explained.
+
+4. CORE CONSTRAINTS
+-----------------------------------------------------------------------------
+- No assumptions of real-time access to production systems.
+- PCI scope determination for CRN/Tokenization candidates must be explainable.
+- Output must be understandable by non-technical users.
+
+5. SIMPLIFICATION GOALS
+-----------------------------------------------------------------------------
+- Clearly and simply communicate PCI data interdependencies so teams can quickly 
+  understand how PCI data flows across systems and where interventions will have 
+  the greatest risk-reduction impact.
+- Enable targeted tokenization and data removal decisions by highlighting points 
+  in the data flow where upstream changes would most effectively reduce downstream 
+  PCI exposure.
+- Optionally demonstrate downstream scope reduction, showing how tokenizing PCI data 
+  at upstream systems results in a CRN being propagated instead of the actual PAN, 
+  thereby reducing PCI scope for dependent systems.
+- Identify emerging PCI scope early by proposing mechanisms to detect signals of 
+  change—such as metadata modifications, dependency shifts, or documentation updates—
+  that may indicate newly introduced PCI exposure and flag them for review.
+
+6. EXPECTED DELIVERABLES & OUTPUTS
+-----------------------------------------------------------------------------
+The target state is a clear, explainable representation of PCI data flow across systems 
+that enables informed decisions on tokenization, segmentation, and scope reduction:
+
+- A visual representation (diagram, graph, or dashboard) that maps the data movement 
+  between PCI impacted systems.
+  * Inferred relationships must be clearly distinguished from metadata-defined 
+    relationships and supported by explainable rationale.
+- Working code which converts the from graph or dataset to the to graph or dataset.
+- Unit tests which can be used to validate the output.
+- A short explanation of how to interpret the solution.
+- Ability to query/analytically interpret the input & output to identify which 
+  systems have the most PCI impacted connections.
+- Impact analysis.
+- Calculate the current risk score vs the target risk score, showing a meaningful 
+  reduction in the risk of PCI data, by reducing the surface area by nodes and edges 
+  as much as safely possible.
+- Short Video explaining approach, demonstrating tool, and solution for PCI risk reduction.
+- Teams are encouraged to pursue an intelligent solution that understands the 
+  PCI Adherence strategy of tokenization.
+
+7. SUCCESS CRITERIA
+-----------------------------------------------------------------------------
+Successful solutions will present a clean, intuitive visualization that creates order 
+out of the complexity of PCI-related system interdependencies and is understandable 
+by audiences with varying levels of technical expertise. Solutions will be evaluated 
+against the following criteria:
+
+- Simplification and reduction of PCI surface area
+- Clarity and usability
+The visualization is easy to navigate and interpret, allowing both technical and 
+non-technical audiences to quickly grasp PCI data flows, system roles, and scope implications.
+
+- Accuracy and fidelity to inputs
+The model accurately reflects the source data, assumptions, and documentation provided, 
+with no material misrepresentation of systems, relationships, or data flows.
+
+- Explainability of PCI scope and data lineage
+The solution clearly explains how PCI data originates, propagates, and contributes to 
+PCI scope, including the ability to trace lineage across systems in an understandable way.
+
+- Clear distinction between relationship types
+The visualization explicitly differentiates between relationships derived from authoritative 
+metadata and those inferred through analysis or heuristics.
+
+- Applicability to real enterprise use
+The approach is practical, scalable, and realistic for use in a large enterprise 
+environment, supporting day-to-day architecture, risk, and compliance decision-making.
+
+- Extensibility and ease of onboarding
+The design supports the onboarding of new systems and data sources with minimal rework, 
+demonstrating a clear path for ongoing evolution and reuse.
+
+8. PCI 101
+-----------------------------------------------------------------------------
+The information below is an introduction to the world of PCI (Payment Card Industry) 
+standards and adherence within Wells Fargo.
+
+Develop You Intro to PCI: PCI Basics
+Architecture standards and guidelines can be found on Confluence - PCI/CDE Application 
+Migration Readiness - PCI Cards and Merchant Services - Enterprise Confluence
+
+Copilot is a great resource for overall PCI-DSS standards, and how Wells Fargo is 
+strategically implementing those standards.
+
+Key Terms:
+- PCI – Payment Card Industry
+- PCI Data – Cardholder data; the confidential data that enables a debit or credit 
+  card to function
+- PAN – Primary Account Number; the transactable number on the customer's card
+- CRN – Card Reference Number; a tokenized version of the PAN; the first and last 
+  4 digits match the PAN, while the remaining digits are non-reversible
+- CDE – Cardholder Data Environment; a secure segment of the network where systems 
+  containing cardholder/PCI data are isolated from other non-PCI systems via 
+  higher security standards and firewalls.
+
+=============================================================================
+END OF DOCUMENT
+=============================================================================

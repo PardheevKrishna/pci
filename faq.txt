@@ -1,0 +1,368 @@
+=============================================================================
+PCI HACKATHON 2026 - OFFICIAL FAQ & CLARIFICATIONS
+=============================================================================
+
+This FAQ supports the PCI problem statement and captures clarifications on 
+scope, data, setup, constraints, and expected outputs.
+
+-----------------------------------------------------------------------------
+SCOPE & INTENT
+-----------------------------------------------------------------------------
+
+1. What is PCI?
+Payment Card Industry (PCI) Data Security Standards (DSS) are the security 
+standards put in place by the consortium of the five largest credit card 
+networks to safeguard credit and debit card transactions against fraud and 
+data breach by protecting the cardholder data elements that make those 
+transactions possible.
+
+2. Do we need deep PCI or graph theory expertise to participate?
+No. The problem is designed to be approachable to teams with varying technical 
+backgrounds. Clear reasoning and explainability are valued more than specialized 
+domain knowledge.
+
+3. Are we expected to fix PCI issues or propose remediation plans?
+No. Teams should focus on understanding and communicating current-state PCI 
+data flow and dependencies. Remediation, enforcement, or control 
+implementation is out of scope.
+
+4. Is there an existing solution for this problem statement?
+No.
+
+5. If a system upstream has PCI and downstream has PCI, and we tokenize the 
+   upstream system, does that mean the downstream system is safe?
+Yes. If the upstream system converts to using the tokenized PAN, or CRN, and 
+only passes the CRN downstream, then its downstream systems are safe from 
+receiving clear card numbers from that upstream system. A system becomes safe 
+when it is only ever in receipt of the CRN from all of its upstream sources.
+
+6. What future target states do the teams need to show?
+The goal is to identify the upstream and downstream data flows and show where 
+tokenization has the greatest reduction of clear card number usage, but not 
+to fix the data itself.
+
+7. For the data we have the parent and child app IDs. What is the difficulty 
+   the hackathon teams can help solve?
+Attempting to map these relationships manually is not reliable and is incredibly 
+time consuming, so it is not sustainable as systems change, are built, or 
+replaced. And when the data is analyzed with currently available Copilot access, 
+it cannot handle the data well enough for the desired outcome.
+
+8. If an upstream system tokenizes and sends only the CRN downstream, what 
+   happens if the downstream system needs the actual PAN or card number?
+If the downstream system truly needs the actual card number and cannot function 
+with the CRN, then that system is required to stay in scope of the CDE segment 
+and must utilize the centralized RISE or Apigee PCI services to detokenize 
+the CRN back into the actual card number.
+
+9. If a system tokenizes and only has the CRN to send, will its downstream 
+   systems be okay?
+For this exercise, the focus is on showing where the greatest lift from 
+tokenization is. Once actual tokenization efforts begin, separate activities 
+will be needed for downstream systems either to accept the CRN or to onboard 
+to RISE or Apigee PCI services to convert the CRN back into the actual PAN.
+
+-----------------------------------------------------------------------------
+INPUT DATA & ASSUMPTIONS
+-----------------------------------------------------------------------------
+
+1. Where are the data sets from?
+- Data sets 1 through 4 are system extracts straight from querying ServiceNow BAM 
+  so that app-to-app connectivity can be analyzed.
+- Data sets 5 and 6 come from PCI team knowledge, surveys, and Splunk to help 
+  compensate for the fact that BAM is not 100 percent accurate.
+
+2. Is BAM considered the source of truth?
+BAM is the system of record and the authoritative starting point, but it may 
+be incomplete or imprecise. Teams may identify gaps or discrepancies, provided 
+those are clearly explained and supported by evidence from the provided data.
+
+3. Do we get sample PCI data for this hackathon?
+Yes. The card numbers themselves are masked for customer protection, but the 
+layout of the card number was retained in masking. Samples of card numbers 
+are in Data Set 6.
+
+4. What datasets will be provided?
+Please see Section 3, Inputs, of the problem statement for details on the data sets. 
+These data sets, in .csv format, along with the data dictionary, will be provided 
+in the team's Git repositories at the start of the hackathon.
+
+5. What does "All" mean for Datasets 2 and 3?
+This has been updated in the problem statement to say "All Systems (regardless 
+of PCI status)".
+
+6. BAM data is self-reported. Is that why we need to cross-reference with Splunk?
+Yes. BAM data is self-reported, so even though it is the system of record, it can 
+be inaccurate. The inclusion of the Splunk log samples showing card numbers in 
+systems not flagged as PCI is meant to show that clear card numbers can be 
+distributed to systems that are not flagged as PCI.
+
+7. Why is Splunk data being included?
+The Splunk logs are examples to show how PCI data is inadvertently propagated 
+to non-PCI systems that are not supposed to have it.
+
+8. Is there a manual effort to share with the teams or a current system that 
+   shows the data lineage?
+There is no current system other than BAM where systems show, under Risk & 
+Compliance, what PCI data they use, and then list their relationships. There is 
+no separate system that shows connectivity between systems proving that they are 
+specifically passing PCI data.
+An example of a manual effort to map system interdependencies for one small use 
+case is attached separately. Those example App IDs are actual App IDs and will 
+be obfuscated in the official data sets once released to the teams.
+
+9. Data Set 6 for the Splunk logs says that the PCI flag is No, but card numbers 
+   were found in logs. Are we manually updating that information?
+Not in BAM. This is supplemental data to highlight how PCI data leakage happens. 
+It is not an extract from an authoritative source, but supplemental information 
+gathered by the applications.
+
+10. BAM vs. Splunk data reliability: which one is better?
+The Splunk data set is provided as supplemental data to help highlight how PAN 
+leakage can occur and how systems end up receiving PCI data without knowing it, 
+so they believe they are not PCI systems. BAM is considered the system of record 
+for application metadata, so it should be treated as close to the source of 
+truth as possible, while still recognizing that BAM is manually updated and 
+can contain discrepancies.
+
+11. Is there a possibility of PCI applications being downstream of non-PCI 
+    applications?
+Yes, this is possible. For example, application CISN – CRS Integration Services 
+is a PCI application, and it receives information from about 60 upstream systems, 
+including non-PCI applications such as 1MKTG for marketing data and AIRRP for 
+calculating interest rates.
+
+-----------------------------------------------------------------------------
+HACKATHON SET-UP
+-----------------------------------------------------------------------------
+
+1. Environments: where can teams deploy? OCP?
+Yes. If you want to use non-production OCP, you can, but namespaces are not 
+being provided. You can increase capacity for your app in IDP to support 
+this exercise.
+
+2. When do the teams get the data?
+When the Git repositories are set up and made available to the teams at the start 
+of the hackathon. The data sets will be in the team's Git repositories in 
+.csv format, along with the data dictionary.
+
+3. What are the next steps after team registration in order to get started?
+GitHub repositories are being set up. Teams will be provided with access to 
+their repositories, Tachyon keys, and executive Copilot licenses either right 
+before or at the very start of the hackathon. By the start of the hackathon on 
+Friday, everyone should have everything needed to begin.
+
+4. Can teams move their materials to the sandbox ahead of time?
+No. For fairness, everyone will get access to their repositories at the same 
+time and can then move their materials in.
+
+5. Will teams be getting extra tokens to use premium Copilot models?
+A separate request has been made to bulk-upgrade the teams to get extra tokens.
+
+6. Do teams need to raise any entitlement requests prior to the start, like 
+   Splunk access?
+No. Everything needed will be provided. Teams will not need direct access to Splunk.
+
+7. Do we have any lab setup for this that teams will be provided access to?
+Organizer answer not yet provided.
+
+8. Is there any troubleshooting support in the sandbox environment to help 
+   teams if there are install issues?
+Organizer answer not yet provided.
+
+9. Can we include a step-by-step guide of what to install in the FAQs by Friday?
+No specific tech approach or solution is being mandated. It is up to each team 
+to install items based on the technologies they prefer to use.
+
+10. Do teams need access to anything other than GitHub Copilot and Visual Studio?
+No. Teams will be getting GitHub access, Tachyon keys, and access to Copilot 
+by Friday.
+
+11. If teams have additional questions, who can they talk to?
+Post the questions in the Office Hours chat.
+
+12. Which tech stack needs to be used to implement this solution?
+Anything you are comfortable using. No specific technology is mandated.
+
+13. What infrastructure is available in the sandbox?
+Organizer answer not yet provided.
+
+14. Where does the solution need to be posted in GitHub?
+In the hackathon Git repositories that are being created now.
+
+15. Are the GitHub repositories available to other teams?
+No. These repositories are only available for the hackathon and are not to 
+be used for other purposes.
+
+16. If the team needs to download libraries, are they in the sandbox Artifactory?
+Organizer answer not yet provided.
+
+17. Can teams download libraries into their sandbox?
+Organizer answer not yet provided.
+
+18. Can teams send files from local machines to the sandbox once available?
+Yes. Teams can add files from local machines to their Git repository, including 
+demos and presentations.
+
+19. Can the shared data set be saved to GitHub?
+Yes, but only to the GitHub environment set up within Wells Fargo. Even though 
+the data is cleaned and obfuscated, it is still considered Internal Use Only 
+and should not leave the Wells Fargo network.
+
+-----------------------------------------------------------------------------
+CONSTRAINTS
+-----------------------------------------------------------------------------
+
+1. Can we assume access to source code, repositories, or production systems?
+No. Solutions must rely only on the datasets and documentation provided. Any 
+detection of change or scope expansion should be based on signals or metadata, 
+not direct system access.
+
+2. Is there a limitation or does there need to be a specific number of nodes 
+   in the graph?
+No. There is no limit to the number of nodes.
+
+3. Is there a max number of hops?
+There is no maximum number of hops. The goal is to understand how systems 
+connect in regard to PCI data as a whole so teams can clearly show where 
+tokenization efforts are most impactful for reducing use of card numbers.
+
+-----------------------------------------------------------------------------
+SIMPLIFICATION GOALS
+-----------------------------------------------------------------------------
+
+1. What kind of output supports the simplification goal best?
+The expected output should clearly show PCI systems and what other systems they 
+are impacting in the most understandable way possible.
+
+-----------------------------------------------------------------------------
+DELIVERABLES & OUTPUTS
+-----------------------------------------------------------------------------
+
+1. Is there a preferred method for the video presentation?
+For alignment with company policy, teams should write a script in Word, use 
+Word's read-aloud, record a soundtrack in Audacity, record the team's video 
+while listening to the voice recording using Snip-It, upload the video to 
+SharePoint, and let SharePoint merge the audio and video.
+In short: use Snip-It, Word read-aloud, Audacity, and SharePoint.
+
+2. Is it guaranteed that the sample data is going to create a DAG?
+No. The source data is not guaranteed to form a Directed Acyclic Graph. The 
+relationships are sourced from ServiceNow and BAM dependency data, which may 
+include cycles, reciprocal dependencies, and non-hierarchical relationships. 
+For this exercise, teams are asked to transform the data into a DAG by applying 
+appropriate assumptions or rules to simplify and resolve those cycles.
+
+3. What kind of output is expected?
+- Show, in the clearest possible way, the PCI systems and what other systems 
+  they are impacting.
+- If teams want to build a chatbot, that is fine. There is no limitation on 
+  the type of experience teams want to design.
+
+4. What is the risk score and calculation method to be used?
+There is no prescribed method for calculating risk. Teams are welcome to create 
+their own method based on their analysis, as long as it is explainable. The 
+goal is to reduce enterprise risk by reducing the number of systems that use 
+clear card numbers.
+
+5. What do you mean by impact analysis?
+For this exercise, impact analysis means evaluating the potential downstream 
+and upstream effects of PCI data flowing through application relationships. This 
+includes identifying which systems may become in scope for PCI due to their 
+connection to PCI-enabled applications, as well as systems that may be unknowingly 
+transmitting, receiving, or exposing cardholder data.
+
+-----------------------------------------------------------------------------
+TARGET STATE
+-----------------------------------------------------------------------------
+
+1. What does success look like?
+A successful solution clearly shows how PCI data flows across systems, highlights 
+where intervention would have the greatest impact, and enables informed 
+decision-making by both technical and non-technical stakeholders.
+
+2. Are AI or LLM-based solutions allowed?
+Yes. AI-assisted approaches are encouraged where appropriate. Solutions should 
+emphasize traceability, explainability, and citation of source material, 
+especially when using LLMs.
+
+3. How should inferred relationships be handled?
+Inferred relationships are allowed but must be clearly distinguished from 
+metadata-defined relationships and accompanied by an explainable rationale. 
+Solutions that blur this distinction will be scored lower.
+
+-----------------------------------------------------------------------------
+VISUALIZATION
+-----------------------------------------------------------------------------
+
+1. Is this a visualization challenge or an analytics challenge?
+This is primarily a visibility and reasoning challenge. Analytics may be used 
+to support insights, such as identifying highly influential systems, but solutions 
+are evaluated on clarity, explainability, and decision support rather than 
+mathematical sophistication alone.
+
+2. Do we need an architectural diagram or a data flow?
+The expectation is that teams provide the best solution they can for showing 
+where tokenization efforts should be focused. For example, if Application A 
+is sending the clear card number to 50 other systems, that should make it easy 
+to see why tokenizing that source would reduce risk for those downstream systems.
+
+-----------------------------------------------------------------------------
+DELIVERABLES & EVALUATION
+-----------------------------------------------------------------------------
+
+1. Is there weighting or a scoring requirement for the use of LLM or AI?
+No. Using AI or an LLM is not part of the core scoring criteria. Core scoring 
+is focused on:
+1. Business value and impact.
+2. Innovation, creativity, and originality.
+3. Technical architecture and engineering quality.
+4. Functionality.
+5. Documentation and communication.
+
+-----------------------------------------------------------------------------
+WHAT TO AVOID
+-----------------------------------------------------------------------------
+
+1. How do we know if a system has a business need to know the PCI data?
+The focus should not be on whether a system has a business need for the clear 
+card number. The focus should be on identifying the existing system connectivity 
+and seeing where clear card number usage can be reduced, regardless of 
+business need.
+
+2. Tokenization solutioning
+The focus of this exercise is not to actually tokenize systems, but to identify 
+which systems are distributing clear card numbers to the most other systems so 
+that, if those heavy hitters are tokenized, most other systems would no 
+longer receive the actual card numbers.
+
+-----------------------------------------------------------------------------
+KEY TERMS
+-----------------------------------------------------------------------------
+- PCI – Payment Card Industry.
+- PCI Data – Cardholder data, the confidential data that enables a debit or 
+  credit card to function.
+- PAN – Primary Account Number, the transactable number on the customer's card.
+- CRN – Card Reference Number, a tokenized version of the PAN where the first 
+  and last four digits match the PAN while the remaining digits are non-reversible.
+- CDE – Cardholder Data Environment, a secure network segment where systems 
+  containing cardholder or PCI data are isolated from other non-PCI systems 
+  via higher security standards and firewalls.
+- Tokenization – Updating a system to use the CRN, or tokenized PAN, so that 
+  it reduces risk and can come out of scope of the CDE segment. These should 
+  be treated as lower-confidence relationships and validated before being used 
+  to determine PCI scope.
+- Inferred Relationships – Dependencies identified based on indirect evidence or 
+  logical assumptions rather than confirmed system integrations. These should 
+  be treated as lower-confidence relationships and validated before being used 
+  to determine PCI scope.
+- Segmentation – Splitting the network intentionally to create separate workloads, 
+  control access, limit lateral movement, and reduce the impact of failures or 
+  attacks. In next-generation data centers, neighborhoods are further segmented 
+  into security zones such as Standard or General, CDE for applications with clear 
+  cardholder data, CPA for Critical Payment Applications, and 3PA for 
+  third-party applications, depending on application needs.
+
+=============================================================================
+END OF FAQ
+=============================================================================

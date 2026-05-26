@@ -1,0 +1,132 @@
+AppID,PCI Flag,Findings in Sept - December Logs,Data Classification,NGDC Neighborhood,LOB,PAN Example - For Email,Stated Upstream Source
+SQJSP,NO,True PAN,CONFIDENTIAL,NH04 - Wealth MGT CDE,TCOO,/data/inbound/FDR_RTLR/307025xxxxxx0909_FDR_RTLR___20_2024.txt processed at runtime; record contained cardholder PAN in clear text,CXIB
+OLSNA,NO,True PAN,CONFIDENTIAL,NH10 - Consumer Lending CDE,WIMT,"and mm_chd_full_acct_no_chd_account_number in ('990436xxxxxx5668', '311158xxxxxx5925')
+order by mm_chd_full_acct_no",
+YUNKD,NO,True PAN,CONFIDENTIAL,NH02 - Core Banking CDE,CT,"{""id"":""153025321933"",""attributes"":{""accountnumber"":""950834xxxxxx1262"",""accountType"":""BANK"",""preferences"":[{""type"":""PAPERLESS""}]}}",PCOZ
+KPO,NO,True PAN,CONFIDENTIAL,NH10 - Consumer Lending CDE,CTO,"and mm_chd_full_acct_no_chd_account_number in ('136074xxxxxx0960', '365840xxxxxx0491')
+order by mm_chd_full_acct_no",EC
+8BCC,NO,True PAN,PROPRIETARY EXTERNAL,#N/A,DTI,"{""id"":""153025321933"",""attributes"":{""accountnumber"":""224396xxxxxx5858"",""accountType"":""BANK"",""preferences"":[{""type"":""PAPERLESS""}]}}",
+HTDKM,NO,True PAN,INTERNAL USE,NH06 - Wholesale Banking CDE,CT,"{""id"":""153025321933"",""attributes"":{""accountnumber"":""959023xxxxxx4950"",""accountType"":""BANK"",""preferences"":[{""type"":""PAPERLESS""}]}}",Written in documents
+8AKP,NO,True PAN,PROPRIETARY EXTERNAL,NH05 - Enterprise Services CDE,TCOO,"""DOC_FILE_NM"", ""oldValue"": null, ""value"": ""654127xxxxxx1913 ecar.pdf""}, {""name"": ""CE_OBJ_STOR_ID"", ""oldValue"": null, ""value"": ""692768xxxxxx2502_FDR_RTLR""}",User Entry
+ACKFR,NO,True PAN,CONFIDENTIAL,#N/A,CT,"""DOC_FILE_NM"", ""oldValue"": null, ""value"": ""431351xxxxxx4115 ecar.pdf""}, {""name"": ""CE_OBJ_STOR_ID"", ""oldValue"": null, ""value"": ""639840xxxxxx4819_FDR_RTLR""}",Credit Bureaus
+8DEKT,NO,True PAN,CONFIDENTIAL,#N/A,DTI,"""DOC_FILE_NM"", ""oldValue"": null, ""value"": ""120630xxxxxx1582 ecar.pdf""}, {""name"": ""CE_OBJ_STOR_ID"", ""oldValue"": null, ""value"": ""346550xxxxxx7614_FDR_RTLR""}",
+PRYC,NO,True PAN,CONFIDENTIAL,NH09 - Assisted Channels CDE,EFT,"""DOC_FILE_NM"", ""oldValue"": null, ""value"": ""194562xxxxxx9738 ecar.pdf""}, {""name"": ""CE_OBJ_STOR_ID"", ""oldValue"": null, ""value"": ""660949xxxxxx0984_FDR_RTLR""}",
+6PNXRD,NO,True PAN,INTERNAL USE,#N/A,CT,"""DOC_FILE_NM"", ""oldValue"": null, ""value"": ""293024xxxxxx2132 ecar.pdf""}, {""name"": ""CE_OBJ_STOR_ID"", ""oldValue"": null, ""value"": ""779144xxxxxx4115_FDR_RTLR""}",8BRC
+JMT,NO,True PAN,INTERNAL USE,NH03 - Digital Channels CDE,CT,"{""id"":""153025321933"",""attributes"":{""accountnumber"":""486023xxxxxx9406"",""accountType"":""BANK"",""preferences"":[{""type"":""PAPERLESS""}]}}",6CWC
+8TCU,NO,True PAN,CONFIDENTIAL,NH04 - Wealth MGT CDE,CT,"and mm_chd_full_acct_no_chd_account_number in ('229177xxxxxx4266', '990782xxxxxx2891')
+order by mm_chd_full_acct_no",HTOLL
+JLF,NO,True PAN,INTERNAL USE,Revolving,CT,"{""id"":""153025321933"",""attributes"":{""accountnumber"":""514828xxxxxx3629"",""accountType"":""BANK"",""preferences"":[{""type"":""PAPERLESS""}]}}",
+BLFOC,NO,True PAN,INTERNAL USE,#N/A,CT,/data/inbound/FDR_RTLR/346226xxxxxx7772_FDR_RTLR___20_2024.txt processed at runtime; record contained cardholder PAN in clear text,PCOZ
+LDR,NO,True PAN,CONFIDENTIAL,NH08 - Data and Analytics Neighborhood,DTI,"and mm_chd_full_acct_no_chd_account_number in ('635228xxxxxx2424', '297408xxxxxx4160')
+order by mm_chd_full_acct_no",JEQZT
+8NYD,NO,True PAN,WELLS FARGO CARD SER,NH10 - Consumer Lending CDE,TCOO,/data/inbound/FDR_RTLR/586756xxxxxx7797_FDR_RTLR___20_2024.txt processed at runtime; record contained cardholder PAN in clear text,
+MLQ,NO,True PAN,INTERNAL USE,NH10 - Consumer Lending CDE,CCIBT,/data/inbound/FDR_RTLR/820910xxxxxx1185_FDR_RTLR___20_2024.txt processed at runtime; record contained cardholder PAN in clear text,User Entry
+WLFMS,NO,True PAN,INTERNAL USE,NH14 - PAA (DMZ) CDE,,"""DOC_FILE_NM"", ""oldValue"": null, ""value"": ""136715xxxxxx2528 ecar.pdf""}, {""name"": ""CE_OBJ_STOR_ID"", ""oldValue"": null, ""value"": ""167668xxxxxx3651_FDR_RTLR""}",User Entry
+LPFR,NO,True PAN,CONFIDENTIAL,NH03 - Digital Channels CDE,DTI,"{""id"":""153025321933"",""attributes"":{""accountnumber"":""954004xxxxxx4862"",""accountType"":""BANK"",""preferences"":[{""type"":""PAPERLESS""}]}}",User Entry
+VLUDM,NO,True PAN,CONFIDENTIAL,#N/A,CT,"and mm_chd_full_acct_no_chd_account_number in ('607114xxxxxx2834', '108001xxxxxx9810')
+order by mm_chd_full_acct_no",PCOZ
+YTRKY,NO,True PAN,INTERNAL USE,#N/A,CCIBT,"SELECT * FROM rds_Customer_Exit_Reason WHERE ACCOUNT_NUMBER in ('141650xxxxxx6900', '170774xxxxxx5485', '574503xxxxxx4344')",
+BLFOC,NO,True PAN,INTERNAL USE,NH10 - Consumer Lending CDE,CS,"{""id"":""153025321933"",""attributes"":{""accountnumber"":""499022xxxxxx3438"",""accountType"":""BANK"",""preferences"":[{""type"":""PAPERLESS""}]}}",GOQD
+WYRZ,NO,True PAN,INTERNAL USE,NH09 - Assisted Channels CDE,CCIBT,/data/inbound/FDR_RTLR/894650xxxxxx2716_FDR_RTLR___20_2024.txt processed at runtime; record contained cardholder PAN in clear text,
+6IVC,NO,True PAN,PROPRIETARY EXTERNAL,NH02 - Core Banking CDE,TCOO,"and mm_chd_full_acct_no_chd_account_number in ('722098xxxxxx2950', '711008xxxxxx1636')
+order by mm_chd_full_acct_no",H2
+MEOZS,NO,True PAN,CONFIDENTIAL,NH07 - Global Pay and Liquidity CDE,CT,"SELECT * FROM rds_Customer_Exit_Reason WHERE ACCOUNT_NUMBER in ('752963xxxxxx2106', '151838xxxxxx3299', '745534xxxxxx5355')",User Entry
+PRWDL,NO,True PAN,CONFIDENTIAL,NH03 - Digital Channels CDE,CT,"""DOC_FILE_NM"", ""oldValue"": null, ""value"": ""922377xxxxxx3171 ecar.pdf""}, {""name"": ""CE_OBJ_STOR_ID"", ""oldValue"": null, ""value"": ""899623xxxxxx8071_FDR_RTLR""}",User Entry
+JSVKR,NO,True PAN,CONFIDENTIAL,NH14 - PAA (DMZ) CDE,CCIBT,"""DOC_FILE_NM"", ""oldValue"": null, ""value"": ""733951xxxxxx0291 ecar.pdf""}, {""name"": ""CE_OBJ_STOR_ID"", ""oldValue"": null, ""value"": ""262136xxxxxx3860_FDR_RTLR""}",
+ZTGW,NO,True PAN,PROPRIETARY EXTERNAL,NH09 - Assisted Channels CDE,CCIBT,"SELECT * FROM rds_Customer_Exit_Reason WHERE ACCOUNT_NUMBER in ('280820xxxxxx8496', '578538xxxxxx8239', '581152xxxxxx4409')",PCOZ
+KIRB,NO,True PAN,CONFIDENTIAL,NH07 - Global Pay and Liquidity CDE,CCIBT,"SELECT * FROM rds_Customer_Exit_Reason WHERE ACCOUNT_NUMBER in ('114584xxxxxx5930', '180509xxxxxx4465', '119881xxxxxx7815')",
+IODMM,NO,True PAN,CONFIDENTIAL,NH01 - Tech Enablement CDE,CT,/data/inbound/FDR_RTLR/468803xxxxxx7792_FDR_RTLR___20_2024.txt processed at runtime; record contained cardholder PAN in clear text,JDH
+NUU,NO,True PAN,CONFIDENTIAL,NH09 - Assisted Channels CDE,CT,"""DOC_FILE_NM"", ""oldValue"": null, ""value"": ""328980xxxxxx4863 ecar.pdf""}, {""name"": ""CE_OBJ_STOR_ID"", ""oldValue"": null, ""value"": ""764527xxxxxx1256_FDR_RTLR""}",
+TCEC,NO,True PAN,CONFIDENTIAL,#N/A,CT,"and mm_chd_full_acct_no_chd_account_number in ('696810xxxxxx7081', '280716xxxxxx2815')
+order by mm_chd_full_acct_no",3RGN5
+MXUKP,NO,True PAN,INTERNAL USE,NH04 - Wealth MGT CDE,CCIBT,"and mm_chd_full_acct_no_chd_account_number in ('770635xxxxxx6920', '968945xxxxxx8258')
+order by mm_chd_full_acct_no",KCEMA
+8BCC,NO,Updated BAM,CONFIDENTIAL,NH07 - Global Pay and Liquidity CDE,DTI,"""DOC_FILE_NM"", ""oldValue"": null, ""value"": ""908709xxxxxx9254 ecar.pdf""}, {""name"": ""CE_OBJ_STOR_ID"", ""oldValue"": null, ""value"": ""827452xxxxxx5837_FDR_RTLR""}",UA
+HNULL,NO,True PAN,PROPRIETARY EXTERNAL,NH06 - Wholesale Banking CDE,CT,/data/inbound/FDR_RTLR/827323xxxxxx8044_FDR_RTLR___20_2024.txt processed at runtime; record contained cardholder PAN in clear text,
+HOGCN,NO,True PAN,CONFIDENTIAL,NH05 - Enterprise Services CDE,CTO,"SELECT * FROM rds_Customer_Exit_Reason WHERE ACCOUNT_NUMBER in ('171522xxxxxx0238', '443862xxxxxx6210', '996481xxxxxx6715')",XRD
+8TCLL,NO,True PAN,CONFIDENTIAL,NH08 - Data and Analytics Neighborhood,DTI,"and mm_chd_full_acct_no_chd_account_number in ('208739xxxxxx4991', '294922xxxxxx6876')
+order by mm_chd_full_acct_no",LCRB
+AIUFC,NO,True PAN,INTERNAL USE,NH01 - Tech Enablement CDE,CS,/data/inbound/FDR_RTLR/880474xxxxxx2523_FDR_RTLR___20_2024.txt processed at runtime; record contained cardholder PAN in clear text,
+TSIJX,NO,True PAN,CONFIDENTIAL,NH05 - Enterprise Services CDE,CT,"{""id"":""153025321933"",""attributes"":{""accountnumber"":""405445xxxxxx2014"",""accountType"":""BANK"",""preferences"":[{""type"":""PAPERLESS""}]}}",LNEDI
+6PNXUI,NO,True PAN,RESTRICTED,NH06 - Wholesale Banking CDE,CT,"""DOC_FILE_NM"", ""oldValue"": null, ""value"": ""702551xxxxxx0786 ecar.pdf""}, {""name"": ""CE_OBJ_STOR_ID"", ""oldValue"": null, ""value"": ""202840xxxxxx7744_FDR_RTLR""}",JDH
+UEZKI,NO,True PAN,CONFIDENTIAL,NH10 - Consumer Lending CDE,CT,"""DOC_FILE_NM"", ""oldValue"": null, ""value"": ""782914xxxxxx8755 ecar.pdf""}, {""name"": ""CE_OBJ_STOR_ID"", ""oldValue"": null, ""value"": ""769623xxxxxx7677_FDR_RTLR""}",HPU
+SPQ,NO,True PAN,CONFIDENTIAL,NH06 - Wholesale Banking CDE,CCIBT,"{""id"":""153025321933"",""attributes"":{""accountnumber"":""909186xxxxxx3266"",""accountType"":""BANK"",""preferences"":[{""type"":""PAPERLESS""}]}}",
+T2O,NO,True PAN,INTERNAL USE,NH10 - Consumer Lending CDE,CT,"SELECT * FROM rds_Customer_Exit_Reason WHERE ACCOUNT_NUMBER in ('198950xxxxxx5400', '471894xxxxxx6391', '644613xxxxxx5401')",EEE
+NUU,NO,True PAN,CONFIDENTIAL,NH09 - Assisted Channels CDE,WIMT,/data/inbound/FDR_RTLR/637372xxxxxx5389_FDR_RTLR___20_2024.txt processed at runtime; record contained cardholder PAN in clear text,8CTG
+TQ6E,NO,True PAN,INTERNAL USE,NH04 - Wealth MGT CDE,CS,"{""id"":""153025321933"",""attributes"":{""accountnumber"":""890000xxxxxx5233"",""accountType"":""BANK"",""preferences"":[{""type"":""PAPERLESS""}]}}",PCOZ
+8EIV,NO,True PAN,CONFIDENTIAL,NH04 - Wealth MGT CDE,CTO,"{""id"":""153025321933"",""attributes"":{""accountnumber"":""879305xxxxxx4279"",""accountType"":""BANK"",""preferences"":[{""type"":""PAPERLESS""}]}}",User Entry
+KCO,NO,True PAN,CONFIDENTIAL,NH04 - Wealth MGT CDE,CCIBT,"SELECT * FROM rds_Customer_Exit_Reason WHERE ACCOUNT_NUMBER in ('270908xxxxxx4559', '799549xxxxxx0684', '683028xxxxxx6051')",
+JLFXM,NO,Updated BAM,CONFIDENTIAL,NH10 - Consumer Lending CDE,DTI,"SELECT * FROM rds_Customer_Exit_Reason WHERE ACCOUNT_NUMBER in ('339230xxxxxx9690', '322777xxxxxx8970', '933632xxxxxx8457')",
+LCUZ,NO,True PAN,CONFIDENTIAL,NH07 - Global Pay and Liquidity CDE,CT,"""DOC_FILE_NM"", ""oldValue"": null, ""value"": ""682700xxxxxx1896 ecar.pdf""}, {""name"": ""CE_OBJ_STOR_ID"", ""oldValue"": null, ""value"": ""446623xxxxxx8613_FDR_RTLR""}",PCOZ
+LZRKY,NO,True PAN,CONFIDENTIAL,NH10 - Consumer Lending CDE,CCIBT,"and mm_chd_full_acct_no_chd_account_number in ('941719xxxxxx6645', '454830xxxxxx5747')
+order by mm_chd_full_acct_no",User Entry
+JFO,NO,True PAN,CONFIDENTIAL,NH04 - Wealth MGT CDE,CCIBT,"{""id"":""153025321933"",""attributes"":{""accountnumber"":""654601xxxxxx4710"",""accountType"":""BANK"",""preferences"":[{""type"":""PAPERLESS""}]}}",KTCZP
+JTTCTL,NO,True PAN,CONFIDENTIAL,NH02 - Core Banking CDE,DTI,"SELECT * FROM rds_Customer_Exit_Reason WHERE ACCOUNT_NUMBER in ('533703xxxxxx3570', '846196xxxxxx9113', '775519xxxxxx0535')",DFINF
+ZIYOB,NO,True PAN,CONFIDENTIAL,NH06 - Wholesale Banking CDE,CCIBT,"{""id"":""153025321933"",""attributes"":{""accountnumber"":""735699xxxxxx2821"",""accountType"":""BANK"",""preferences"":[{""type"":""PAPERLESS""}]}}",LNEDI
+WMR,NO,True PAN,CONFIDENTIAL,NH07 - Global Pay and Liquidity CDE,CCIBT,"""DOC_FILE_NM"", ""oldValue"": null, ""value"": ""834846xxxxxx5450 ecar.pdf""}, {""name"": ""CE_OBJ_STOR_ID"", ""oldValue"": null, ""value"": ""297595xxxxxx5027_FDR_RTLR""}",
+AEERE,NO,True PAN,CONFIDENTIAL,NH09 - Assisted Channels CDE,CT,"and mm_chd_full_acct_no_chd_account_number in ('769853xxxxxx8445', '638834xxxxxx3563')
+order by mm_chd_full_acct_no",
+OLDXX,NO,True PAN,CONFIDENTIAL,NH06 - Wholesale Banking CDE,CT,"{""id"":""153025321933"",""attributes"":{""accountnumber"":""388388xxxxxx6820"",""accountType"":""BANK"",""preferences"":[{""type"":""PAPERLESS""}]}}",
+UEZKI,NO,1008966417,CONFIDENTIAL,NH10 - Consumer Lending CDE,WIMT,"{""id"":""153025321933"",""attributes"":{""accountnumber"":""728392xxxxxx4846"",""accountType"":""BANK"",""preferences"":[{""type"":""PAPERLESS""}]}}",
+JSVCH,YES,True PAN,CONFIDENTIAL,NH02 - Core Banking CDE,CT,"{""id"":""153025321933"",""attributes"":{""accountnumber"":""555794xxxxxx9059"",""accountType"":""BANK"",""preferences"":[{""type"":""PAPERLESS""}]}}",
+NBH,NO,Updated BAM,CONFIDENTIAL,NH02 - Core Banking CDE,CT,/data/inbound/FDR_RTLR/588414xxxxxx4557_FDR_RTLR___20_2024.txt processed at runtime; record contained cardholder PAN in clear text,User Entry
+JHTSS,NO,True PAN,CONFIDENTIAL,NH04 - Wealth MGT CDE,EFT,"""DOC_FILE_NM"", ""oldValue"": null, ""value"": ""990388xxxxxx8613 ecar.pdf""}, {""name"": ""CE_OBJ_STOR_ID"", ""oldValue"": null, ""value"": ""778002xxxxxx7621_FDR_RTLR""}",
+ACKFR,YES,True PAN,CONFIDENTIAL,#N/A,CDO,/data/inbound/FDR_RTLR/901661xxxxxx1535_FDR_RTLR___20_2024.txt processed at runtime; record contained cardholder PAN in clear text,
+BLOQA,NO,True PAN,INTERNAL USE,#N/A,CT,"""DOC_FILE_NM"", ""oldValue"": null, ""value"": ""174209xxxxxx5999 ecar.pdf""}, {""name"": ""CE_OBJ_STOR_ID"", ""oldValue"": null, ""value"": ""659630xxxxxx5458_FDR_RTLR""}",TCEC
+NCE,NO,True PAN,CONFIDENTIAL,NH05 - Enterprise Services CDE,CCIBT,"""DOC_FILE_NM"", ""oldValue"": null, ""value"": ""497494xxxxxx4574 ecar.pdf""}, {""name"": ""CE_OBJ_STOR_ID"", ""oldValue"": null, ""value"": ""160821xxxxxx6066_FDR_RTLR""}",
+9CPC,NO,True PAN,PROPRIETARY EXTERNAL,NH04 - Wealth MGT CDE,EFT,/data/inbound/FDR_RTLR/254041xxxxxx2166_FDR_RTLR___20_2024.txt processed at runtime; record contained cardholder PAN in clear text,LCRB
+8NC1,NO,True PAN,CONFIDENTIAL,NH09 - Assisted Channels CDE,TCOO,"SELECT * FROM rds_Customer_Exit_Reason WHERE ACCOUNT_NUMBER in ('477679xxxxxx0490', '409285xxxxxx5076', '749692xxxxxx8450')",User Entry
+PDRP,NO,True PAN,CONFIDENTIAL,NH04 - Wealth MGT CDE,TCOO,/data/inbound/FDR_RTLR/900781xxxxxx4507_FDR_RTLR___20_2024.txt processed at runtime; record contained cardholder PAN in clear text,
+LSR1,NO,True PAN,CONFIDENTIAL,NH03 - Digital Channels CDE,CCIBT,"{""id"":""153025321933"",""attributes"":{""accountnumber"":""705714xxxxxx2172"",""accountType"":""BANK"",""preferences"":[{""type"":""PAPERLESS""}]}}",VD72
+YCU,NO,True PAN,INTERNAL USE,NH10 - Consumer Lending CDE,DTI,"""DOC_FILE_NM"", ""oldValue"": null, ""value"": ""108318xxxxxx3812 ecar.pdf""}, {""name"": ""CE_OBJ_STOR_ID"", ""oldValue"": null, ""value"": ""204037xxxxxx5327_FDR_RTLR""}",RO
+YWU,NO,True PAN,INTERNAL USE,NH10 - Consumer Lending CDE,WIMT,"""DOC_FILE_NM"", ""oldValue"": null, ""value"": ""741368xxxxxx7802 ecar.pdf""}, {""name"": ""CE_OBJ_STOR_ID"", ""oldValue"": null, ""value"": ""106372xxxxxx0798_FDR_RTLR""}",
+NWCNP,NO,True PAN,INTERNAL USE,#N/A,CTO,"SELECT * FROM rds_Customer_Exit_Reason WHERE ACCOUNT_NUMBER in ('144614xxxxxx8055', '652742xxxxxx0813', '466025xxxxxx4378')",Written in documents
+KTEYN,NO,True PAN,CONFIDENTIAL,NH09 - Assisted Channels CDE,CT,"{""id"":""153025321933"",""attributes"":{""accountnumber"":""820941xxxxxx9310"",""accountType"":""BANK"",""preferences"":[{""type"":""PAPERLESS""}]}}",HPU
+APW,NO,True PAN,CONFIDENTIAL,NH14 - PAA (DMZ) CDE,CT,"{""id"":""153025321933"",""attributes"":{""accountnumber"":""379445xxxxxx8621"",""accountType"":""BANK"",""preferences"":[{""type"":""PAPERLESS""}]}}",
+NMVC,NO,True PAN,CONFIDENTIAL,NH06 - Wholesale Banking CDE,WIMT,"SELECT * FROM rds_Customer_Exit_Reason WHERE ACCOUNT_NUMBER in ('234431xxxxxx2623', '699489xxxxxx6910', '179639xxxxxx9401')",PCOZ
+KDUZ,NO,True PAN,INTERNAL USE,NH07 - Global Pay and Liquidity CDE,TCOO,"SELECT * FROM rds_Customer_Exit_Reason WHERE ACCOUNT_NUMBER in ('463678xxxxxx4925', '639064xxxxxx9793', '939566xxxxxx9598')",YPCH
+PTQYL,NO,True PAN,CONFIDENTIAL,#N/A,WIMT,"SELECT * FROM rds_Customer_Exit_Reason WHERE ACCOUNT_NUMBER in ('454005xxxxxx4731', '236474xxxxxx7385', '406641xxxxxx1872')",
+PCOZ,NO,True PAN,INTERNAL USE,NH10 - Consumer Lending CDE,CTO,"""DOC_FILE_NM"", ""oldValue"": null, ""value"": ""980441xxxxxx2516 ecar.pdf""}, {""name"": ""CE_OBJ_STOR_ID"", ""oldValue"": null, ""value"": ""970330xxxxxx2325_FDR_RTLR""}",
+TSIOX,NO,True PAN,CONFIDENTIAL,#N/A,WIMT,"""DOC_FILE_NM"", ""oldValue"": null, ""value"": ""559550xxxxxx6364 ecar.pdf""}, {""name"": ""CE_OBJ_STOR_ID"", ""oldValue"": null, ""value"": ""759747xxxxxx7321_FDR_RTLR""}",
+6CNC,NO,True PAN,CONFIDENTIAL,NH01 - Tech Enablement CDE,CCIBT,"SELECT * FROM rds_Customer_Exit_Reason WHERE ACCOUNT_NUMBER in ('781448xxxxxx8573', '263166xxxxxx4036', '261260xxxxxx5047')",PCOZ
+BLRWT,NO,True PAN,INTERNAL USE,NH05 - Enterprise Services CDE,WIMT,/data/inbound/FDR_RTLR/256403xxxxxx2563_FDR_RTLR___20_2024.txt processed at runtime; record contained cardholder PAN in clear text,User Entry
+NCE,NO,True PAN,CONFIDENTIAL,NH10 - Consumer Lending CDE,CCIBT,"{""id"":""153025321933"",""attributes"":{""accountnumber"":""431569xxxxxx8587"",""accountType"":""BANK"",""preferences"":[{""type"":""PAPERLESS""}]}}",NNVC
+NADC,NO,True PAN,INTERNAL USE,NH10 - Consumer Lending CDE,DTI,"""DOC_FILE_NM"", ""oldValue"": null, ""value"": ""422730xxxxxx1015 ecar.pdf""}, {""name"": ""CE_OBJ_STOR_ID"", ""oldValue"": null, ""value"": ""879062xxxxxx0650_FDR_RTLR""}",Written in documents
+JRGNS,NO,True PAN,CONFIDENTIAL,NH10 - Consumer Lending CDE,TCOO,"and mm_chd_full_acct_no_chd_account_number in ('609895xxxxxx0362', '382852xxxxxx0708')
+order by mm_chd_full_acct_no",
+6394288,NO,True PAN,PROPRIETARY EXTERNAL,#N/A,DTI,"SELECT * FROM rds_Customer_Exit_Reason WHERE ACCOUNT_NUMBER in ('948114xxxxxx4694', '648840xxxxxx2491', '825923xxxxxx1474')",PCOZ
+JAED,NO,True PAN,CONFIDENTIAL,NH01 - Tech Enablement CDE,WIMT,"SELECT * FROM rds_Customer_Exit_Reason WHERE ACCOUNT_NUMBER in ('620919xxxxxx0274', '712812xxxxxx5764', '582341xxxxxx6005')",Users writing in emails
+LMQX,NO,True PAN,INTERNAL USE,NH05 - Enterprise Services CDE,EFT,/data/inbound/FDR_RTLR/433327xxxxxx2088_FDR_RTLR___20_2024.txt processed at runtime; record contained cardholder PAN in clear text,HAYB
+JEQZY,NO,True PAN,RESTRICTED,NH06 - Wholesale Banking CDE,CCIBT,"and mm_chd_full_acct_no_chd_account_number in ('608732xxxxxx3277', '935477xxxxxx4283')
+order by mm_chd_full_acct_no",
+KPO,NO,True PAN,CONFIDENTIAL,NH07 - Global Pay and Liquidity CDE,DTI,"{""id"":""153025321933"",""attributes"":{""accountnumber"":""215130xxxxxx5880"",""accountType"":""BANK"",""preferences"":[{""type"":""PAPERLESS""}]}}",
+SATK,NO,True PAN,INTERNAL USE,NH10 - Consumer Lending CDE,CCIBT,"SELECT * FROM rds_Customer_Exit_Reason WHERE ACCOUNT_NUMBER in ('918681xxxxxx3382', '559243xxxxxx4179', '552178xxxxxx4947')",Written in documents
+ORB,NO,True PAN,INTERNAL USE,NH08 - Data and Analytics Neighborhood,TCOO,"{""id"":""153025321933"",""attributes"":{""accountnumber"":""932183xxxxxx8470"",""accountType"":""BANK"",""preferences"":[{""type"":""PAPERLESS""}]}}",LCRB
+T2O,NO,True PAN,CONFIDENTIAL,NH01 - Tech Enablement CDE,WIMT,"and mm_chd_full_acct_no_chd_account_number in ('530109xxxxxx1208', '897822xxxxxx9904')
+order by mm_chd_full_acct_no",NNVC
+NPQGS,NO,True PAN,CONFIDENTIAL,#N/A,CT,"{""id"":""153025321933"",""attributes"":{""accountnumber"":""342653xxxxxx9600"",""accountType"":""BANK"",""preferences"":[{""type"":""PAPERLESS""}]}}",
+YUNKD,NO,True PAN,INTERNAL USE,NH10 - Consumer Lending CDE,CCIBT,"SELECT * FROM rds_Customer_Exit_Reason WHERE ACCOUNT_NUMBER in ('302102xxxxxx1440', '138720xxxxxx7445', '342074xxxxxx9736')",WAPYR
+NEO2,NO,True PAN,CONFIDENTIAL,NH01 - Tech Enablement CDE,TCOO,"""DOC_FILE_NM"", ""oldValue"": null, ""value"": ""172034xxxxxx4995 ecar.pdf""}, {""name"": ""CE_OBJ_STOR_ID"", ""oldValue"": null, ""value"": ""826246xxxxxx4703_FDR_RTLR""}",PCOZ
+6394288,NO,True PAN,PROPRIETARY EXTERNAL,NH14 - PAA (DMZ) CDE,TCOO,/data/inbound/FDR_RTLR/804436xxxxxx8495_FDR_RTLR___20_2024.txt processed at runtime; record contained cardholder PAN in clear text,PCOZ
+HCV369,NO,True PAN,CONFIDENTIAL,NH06 - Wholesale Banking CDE,CT,"SELECT * FROM rds_Customer_Exit_Reason WHERE ACCOUNT_NUMBER in ('225380xxxxxx0783', '457468xxxxxx9521', '728167xxxxxx2576')",3RGN5
+JNJX,NO,True PAN,INTERNAL USE,NH10 - Consumer Lending CDE,CCIBT,"""DOC_FILE_NM"", ""oldValue"": null, ""value"": ""979073xxxxxx3336 ecar.pdf""}, {""name"": ""CE_OBJ_STOR_ID"", ""oldValue"": null, ""value"": ""509600xxxxxx2175_FDR_RTLR""}",
+VBCKS,NO,True PAN,CONFIDENTIAL,NH14 - PAA (DMZ) CDE,CT,"""DOC_FILE_NM"", ""oldValue"": null, ""value"": ""637009xxxxxx3603 ecar.pdf""}, {""name"": ""CE_OBJ_STOR_ID"", ""oldValue"": null, ""value"": ""779524xxxxxx9584_FDR_RTLR""}",
+APW,NO,True PAN,INTERNAL USE,NH03 - Digital Channels CDE,TCOO,"SELECT * FROM rds_Customer_Exit_Reason WHERE ACCOUNT_NUMBER in ('160234xxxxxx4049', '401137xxxxxx0706', '154858xxxxxx8709')",
+JSEK,NO,True PAN,CONFIDENTIAL,NH07 - Global Pay and Liquidity CDE,CT,"""DOC_FILE_NM"", ""oldValue"": null, ""value"": ""390441xxxxxx1735 ecar.pdf""}, {""name"": ""CE_OBJ_STOR_ID"", ""oldValue"": null, ""value"": ""838681xxxxxx3123_FDR_RTLR""}",GOQD
+PMQB,NO,True PAN,CONFIDENTIAL,#N/A,CCIBT,/data/inbound/FDR_RTLR/327952xxxxxx9727_FDR_RTLR___20_2024.txt processed at runtime; record contained cardholder PAN in clear text,User Entry
+8TCU,NO,True PAN,CONFIDENTIAL,NH10 - Consumer Lending CDE,CT,"{""id"":""153025321933"",""attributes"":{""accountnumber"":""115771xxxxxx6202"",""accountType"":""BANK"",""preferences"":[{""type"":""PAPERLESS""}]}}",
+LCUZ,NO,True PAN,CONFIDENTIAL,NH10 - Consumer Lending CDE,CT,"SELECT * FROM rds_Customer_Exit_Reason WHERE ACCOUNT_NUMBER in ('211297xxxxxx8671', '594317xxxxxx1979', '648301xxxxxx0259')",User Entry
+NEO2,NO,True PAN,INTERNAL USE,NH10 - Consumer Lending CDE,DTI,"{""id"":""153025321933"",""attributes"":{""accountnumber"":""764247xxxxxx9832"",""accountType"":""BANK"",""preferences"":[{""type"":""PAPERLESS""}]}}",ZT
+NPQC,,True PAN,CONFIDENTIAL,NH07 - Global Pay and Liquidity CDE,CDO,"{""id"":""153025321933"",""attributes"":{""accountnumber"":""994230xxxxxx9163"",""accountType"":""BANK"",""preferences"":[{""type"":""PAPERLESS""}]}}",Credit Bureaus
+OLSNA,NO,True PAN,CONFIDENTIAL,NH09 - Assisted Channels CDE,CT,"""DOC_FILE_NM"", ""oldValue"": null, ""value"": ""418702xxxxxx2862 ecar.pdf""}, {""name"": ""CE_OBJ_STOR_ID"", ""oldValue"": null, ""value"": ""920776xxxxxx7977_FDR_RTLR""}",PCOZ
+LDUCG,NO,True PAN,INTERNAL USE,NH01 - Tech Enablement CDE,CCIBT,"{""id"":""153025321933"",""attributes"":{""accountnumber"":""500613xxxxxx4780"",""accountType"":""BANK"",""preferences"":[{""type"":""PAPERLESS""}]}}",Written in documents
+AREKP,NO,True PAN,INTERNAL USE,NH07 - Global Pay and Liquidity CDE,CT,/data/inbound/FDR_RTLR/353868xxxxxx1255_FDR_RTLR___20_2024.txt processed at runtime; record contained cardholder PAN in clear text,
+JSEK,NO,True PAN,CONFIDENTIAL,NH03 - Digital Channels CDE,CDO,/data/inbound/FDR_RTLR/974234xxxxxx1073_FDR_RTLR___20_2024.txt processed at runtime; record contained cardholder PAN in clear text,PCOZ
+MXQV3,NO,True PAN,CONFIDENTIAL,NH08 - Data and Analytics Neighborhood,DTI,/data/inbound/FDR_RTLR/478645xxxxxx1968_FDR_RTLR___20_2024.txt processed at runtime; record contained cardholder PAN in clear text,User Entry
+BLRWT,NO,True PAN,CONFIDENTIAL,#N/A,CCIBT,"""DOC_FILE_NM"", ""oldValue"": null, ""value"": ""609021xxxxxx5331 ecar.pdf""}, {""name"": ""CE_OBJ_STOR_ID"", ""oldValue"": null, ""value"": ""752433xxxxxx5023_FDR_RTLR""}",JEQZT
+VPUZD,NO,True PAN,CONFIDENTIAL,#N/A,TCOO,"{""id"":""153025321933"",""attributes"":{""accountnumber"":""255080xxxxxx0971"",""accountType"":""BANK"",""preferences"":[{""type"":""PAPERLESS""}]}}",JEQZT
+8XE3,NO,True PAN,INTERNAL USE,NH14 - PAA (DMZ) CDE,CT,"and mm_chd_full_acct_no_chd_account_number in ('601750xxxxxx5047', '414899xxxxxx0050')
+order by mm_chd_full_acct_no",emails
+SUF,NO,True PAN,PUBLIC,NH06 - Wholesale Banking CDE,DTI,"and mm_chd_full_acct_no_chd_account_number in ('498346xxxxxx1249', '897163xxxxxx4851')
+order by mm_chd_full_acct_no",
+ZBYWS,YES,True PAN,INTERNAL USE,#N/A,TCOO,"SELECT * FROM rds_Customer_Exit_Reason WHERE ACCOUNT_NUMBER in ('353300xxxxxx1098', '657739xxxxxx3096', '868517xxxxxx9422')",PCOZ
